@@ -131,16 +131,16 @@
       },
       "System.CommandLine": {
         "type": "Transitive",
-        "resolved": "2.0.0-beta4.22272.1",
-        "contentHash": "1uqED/q2H0kKoLJ4+hI2iPSBSEdTuhfCYADeJrAqERmiGQ2NNacYKRNEQ+gFbU4glgVyK8rxI+ZOe1onEtr/Pg=="
+        "resolved": "2.0.15",
+        "contentHash": "zsnY7Ex2dPmbS/Nrg5RUKJFCEMbHeP9TdzmTJrsNh59mgr8ulba1SHmE1SVgmVqivvr79kV1GAlInC44F4ggEg=="
       },
       "usync.commands.core": {
         "type": "Project",
         "dependencies": {
           "IdentityModel": "[7.0.0, )",
           "Microsoft.Extensions.Configuration.Abstractions": "[10.0.15, )",
-          "System.CommandLine": "[2.0.0-beta4.22272.1, )",
-          "uSync.FolderChecks": "[17.0.0, )"
+          "System.CommandLine": "[2.0.15, )",
+          "uSync.FolderChecks": "[1.0.0, )"
         }
       },
       "usync.folderchecks": {
