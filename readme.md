@@ -1,5 +1,8 @@
 # uSync Command Line library
 
+[![uSync.Cli versions](https://releases.jumoo.co.uk/badges/versions/uSync.Cli.svg)](https://releases.jumoo.co.uk/package.html?name=uSync.Cli)
+[![uSync.Cli downloads](https://releases.jumoo.co.uk/badges/downloads/uSync.Cli.svg)](https://www.nuget.org/packages/uSync.Cli)
+
 ### uSync command line for Umbraco v15+
 
 This is the v15+ version of the uSync command line util, it uses the ManagementAPI (and the uSync Management API) to do the funky stuff without
