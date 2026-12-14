@@ -24,9 +24,9 @@
       },
       "NUnit": {
         "type": "Direct",
-        "requested": "[4.3.2, )",
-        "resolved": "4.3.2",
-        "contentHash": "puVXayXNmEu7MFQSUswGmUjOy3M3baprMbkLl5PAutpeDoGTr+jPv33qAYsqxywi2wJCq8l/O3EhHoLulPE1iQ=="
+        "requested": "[5.0.0, )",
+        "resolved": "5.0.0",
+        "contentHash": "tW5Juazgh4CI4pXo5c9c2J9J4i9vwZMm/FJ+gRRe0plJHLCz7Ck/raPuE5q1xWmLAUwpao4Ht1Uy1uRN3Wo5sw=="
       },
       "NUnit3TestAdapter": {
         "type": "Direct",
@@ -1188,7 +1188,7 @@
         "type": "Project",
         "dependencies": {
           "Microsoft.AspNetCore.SignalR.Client": "[10.0.15, )",
-          "uSync.Commands.Core": "[17.0.0, )"
+          "uSync.Commands.Core": "[1.0.0, )"
         }
       },
       "usync.commands.core": {
@@ -1197,7 +1197,7 @@
           "IdentityModel": "[7.0.0, )",
           "Microsoft.Extensions.Configuration.Abstractions": "[10.0.15, )",
           "System.CommandLine": "[2.0.0-beta4.22272.1, )",
-          "uSync.FolderChecks": "[17.0.0, )"
+          "uSync.FolderChecks": "[1.0.0, )"
         }
       },
       "usync.folderchecks": {
