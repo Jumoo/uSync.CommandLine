@@ -10,7 +10,6 @@ life, and nothing after that.
 | Version | Branch | Standard support ends | Security fixes end |
 | --- | --- | --- | --- |
 | 17.x | `v17/main` | November 2027 | November 2028 |
-| 13.x | `v13/main` | December 2025 | December 2026 |
 | Older | — | Ended | Ended |
 
 Security fixes are free for every version inside its support period, and never need an
