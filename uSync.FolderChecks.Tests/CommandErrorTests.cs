@@ -93,17 +93,16 @@ public class CommandErrorTests
     {
         var client = new HttpClient(new FixedResponseHandler(HttpStatusCode.Unauthorized));
 
-        var ex = Assert.ThrowsAsync<SyncAuthenticationException>(() => client.GetAccessToken(Auth));
+        var ex = await Assert.ThrowsAsync<SyncAuthenticationException>(() => client.GetAccessToken(Auth));
         Assert.That(ex!.Message, Does.Contain("rejected the client id/secret").And.Contain("401"));
         Assert.That(ex.Message, Does.Not.Contain(Auth.ClientSecret));
-        await Task.CompletedTask;
     }
 
     [Test]
-    public void Server_Errors_Are_Not_Credential_Errors()
+    public async Task Server_Errors_Are_Not_Credential_Errors()
     {
         var client = new HttpClient(new FixedResponseHandler(HttpStatusCode.InternalServerError));
-        Assert.ThrowsAsync<HttpRequestException>(() => client.GetAccessToken(Auth));
+        await Assert.ThrowsAsync<HttpRequestException>(() => client.GetAccessToken(Auth));
     }
 
     [Test]
